@@ -1,0 +1,6 @@
+name: "Spec Ops Snipers - Night Operation"
+id: night-vision-units
+version: "2.0"
+author: "Rusty23"
+description: "Adds +NV variants of HPWs and soldier armor with night vision + Spec Ops laser/plasma sniper rifles."
+master: xcom1

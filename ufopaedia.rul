@@ -1,0 +1,111 @@
+ufopaedia:
+  # --- ZBRANĚ ---
+  - id: STR_SPEC_OPS_SNIPER_RIFLE
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_SPEC_OPS_SNIPER_RIFLE
+    text: STR_SPEC_OPS_SNIPER_RIFLE_UFOPEDIA
+    
+  - id: STR_SPEC_OPS_LASER_SNIPER
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_SPEC_OPS_LASER_SNIPER
+    text: STR_SPEC_OPS_LASER_SNIPER_UFOPEDIA
+  
+  - id: STR_SPEC_OPS_LASER_CLIP
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_SPEC_OPS_LASER_SNIPER
+    text: STR_SPEC_OPS_LASER_CLIP_UFOPEDIA
+    
+  - id: STR_SPEC_OPS_PLASMA_SNIPER
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_SPEC_OPS_PLASMA_SNIPER
+    text: STR_SPEC_OPS_PLASMA_SNIPER_UFOPEDIA
+    
+  - id: STR_9K145_SHTIL
+    type_id: 4                 # Typ 4 je pro zbraně (Weapon Page)
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_9K145_SHTIL_UFOPEDIA
+    rect_stats:
+      x: 160
+      y: 10
+      width: 150
+      height: 60
+
+  - id: STR_MATADOR_HEAT_ROCKET
+    type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
+    text: STR_MATADOR_HEAT_ROCKET_UFOPEDIA
+  
+  # --- NV ZBROJE (Vojáci) ---
+  - id: STR_PERSONAL_ARMOR_NV_UC
+    type_id: 5                 
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_NIGHT_VISION
+      - STR_PERSONAL_ARMOR
+    text: STR_PERSONAL_ARMOR_NV_UFOPEDIA
+    
+  - id: STR_POWER_SUIT_NV_UC
+    type_id: 5
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_POWER_SUIT
+      - STR_NIGHT_VISION
+    text: STR_POWER_SUIT_NC_UFOPEDIA
+    
+  - id: STR_FLYING_SUIT_NV_UC
+    type_id: 5
+    section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_FLYING_SUIT
+      - STR_NIGHT_VISION
+    text: STR_FLYING_SUIT_NV_UFOPEDIA
+
+    # --- NV TANKY (HWP) --- 
+  - id: STR_TANK_CANNON_NV
+    type_id: 3
+    section: STR_HEAVY_WEAPONS_PLATFORMS
+    text: STR_TANK_CANNON_NV_UFOPEDIA
+    weapon: STR_CANNON
+    requires:
+      - STR_NIGHT_VISION
+
+  - id: STR_TANK_ROCKET_LAUNCHER_NV
+    type_id: 3
+    section: STR_HEAVY_WEAPONS_PLATFORMS
+    text: STR_TANK_ROCKET_LAUNCHER_NV_UFOPEDIA
+    weapon: STR_ROCKET_LAUNCHER
+    requires:
+      - STR_NIGHT_VISION
+
+  - id: STR_TANK_LASER_CANNON_NV
+    type_id: 3
+    section: STR_HEAVY_WEAPONS_PLATFORMS
+    weapon: STR_LASER_CANNON
+    requires:
+      - STR_LASER_CANNON
+      - STR_NIGHT_VISION
+    text: STR_TANK_LASER_CANNON_NV_UFOPEDIA
+
+  - id: STR_HOVERTANK_PLASMA_NV
+    type_id: 4
+    section: STR_HEAVY_WEAPONS_PLATFORMS
+    requires:
+      - STR_NIGHT_VISION
+      - STR_NEW_FIGHTER_CRAFT
+    text: STR_HOVERTANK_PLASMA_NV_UFOPEDIA
+
+  - id: STR_HOVERTANK_LAUNCHER_NV
+    type_id: 4
+    section: STR_HEAVY_WEAPONS_PLATFORMS
+    requires:
+      - STR_NIGHT_VISION
+      - STR_NEW_FIGHTER_CRAFT
+    text: STR_NIGHT_VISION_UFOPEDIA

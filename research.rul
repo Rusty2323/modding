@@ -1,0 +1,136 @@
+research:
+  # --- ZÁKLADNÍ TECHNOLOGIE ---
+  - name: STR_NIGHT_VISION
+    cost: 180
+    points: 15
+    dependencies:
+      - STR_MOTION_SCANNER
+      - STR_LASER_WEAPONS
+
+
+  # --- PLAZMOVÁ LINIE ---
+  - name: STR_PLASMA_PISTOL_CLIP
+    cost: 400
+    points: 5
+    needItem: true
+    dependencies:
+      - STR_ELERIUM_115
+      
+  - name: STR_PLASMA_PISTOL
+    cost: 600
+    points: 20
+    needItem: true
+    dependencies:
+      - STR_LASER_CANNON
+      - STR_PLASMA_PISTOL_CLIP
+    
+  - name: STR_PLASMA_RIFLE
+    cost: 300
+    points: 30
+    needItem: true
+    dependencies:
+      - STR_PLASMA_PISTOL
+      - STR_PLASMA_PISTOL_CLIP
+      
+  - name: STR_PLASMA_RIFLE_CLIP
+    cost: 150
+    points: 15
+    needItem: true
+    dependencies:
+      - STR_PLASMA_RIFLE
+
+  - name: STR_HEAVY_PLASMA
+    cost: 600
+    points: 50
+    needItem: true
+    dependencies:
+      - STR_PLASMA_RIFLE
+      - STR_PLASMA_RIFLE_CLIP
+      
+  - name: STR_HEAVY_PLASMA_CLIP
+    cost: 200
+    points: 20
+    needItem: true
+    dependencies:
+      - STR_HEAVY_PLASMA
+
+  - name: STR_PLASMA_CANNON # Výzkum leteckého Plasma Beamu
+    cost: 660
+    points: 25
+    dependencies:
+      - STR_HEAVY_PLASMA        # Nahrazuje DEP1 (výzkum zbraně)
+      - STR_HEAVY_PLASMA_CLIP   # Nahrazuje DEP2 (výzkum munice)
+      - STR_UFO_POWER_SOURCE    # Podmínka pro zdroj energie (jako v '94)
+      - STR_UFO_NAVIGATION      # Podmínka pro zaměřování (jako v '94)
+      
+  - name: STR_BLASTER_LAUNCHER
+    cost: 900
+    points: 60
+    needItem: true          # Musíš ho mít v držení (to je základ)
+    dependencies:
+      - STR_UFO_NAVIGATION  # Musíš chápat, jak funguje navádění v 3D prostoru
+      - STR_STR_SPEC_OPS_LASER_SNIPER    # Trigger tvé éry P4 (Veteran)
+      - STR_ALIEN_COMMANDER # Vyžaduje výslech špičky (opravdový gatekeeper)
+
+  # --- SPEC OPS SNIPER PROGRAM ---
+  - name: STR_SPEC_OPS_LASER_SNIPER
+    cost: 400
+    points: 40
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_LASER_CANNON
+      - STR_PLASMA_PISTOL_CLIP
+      
+  - name: STR_SPEC_OPS_PLASMA_SNIPER
+    cost: 800
+    points: 60
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_PLASMA_CANNON
+      - STR_UFO_NAVIGATION
+      - STR_BLASTER_LAUNCHER
+      
+  - name: STR_FUSION_MISSILE
+    cost: 800
+    points: 30
+    dependencies:
+      - STR_PLASMA_CANNON    # KLÍČOVÉ: Musíš nejdřív umět Plazmu (Solaris)
+      - STR_BLASTER_LAUNCHER # Musíš umět technologii navádění Archangel
+      - STR_BLASTER_BOMB     # Musíš pochopit stabilizaci antihmoty
+
+
+  # --- NV UPGRADE PROGRAM (Odemkne výrobu NV verzí) ---
+  # Tyto nepotřebují vlastní cost, odemknou se automaticky při splnění podmínek
+  - name: STR_PERSONAL_ARMOR_NV
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_PERSONAL_ARMOR
+
+  - name: STR_POWER_SUIT_NV
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_POWER_SUIT
+
+  - name: STR_FLYING_SUIT_NV
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_FLYING_SUIT
+
+  - name: STR_HOVERTANK_PLASMA_NV
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_PLASMA_CANNON   
+      - STR_NEW_FIGHTER_CRAFT
+      
+  - name: STR_TANK_CANNON_NV
+    dependencies:
+      - STR_NIGHT_VISION
+ 
+  - name: STR_TANK_ROCKET_LAUNCHER_NV
+    dependencies:
+      - STR_NIGHT_VISION
+
+  - name: STR_TANK_LASER_CANNON_NV
+    dependencies:
+      - STR_NIGHT_VISION
+      - STR_LASER_CANNON

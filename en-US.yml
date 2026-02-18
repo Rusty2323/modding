@@ -1,0 +1,311 @@
+  # --- 1. AIRCRAFT & WEAPONS ---
+  STR_INTERCEPTOR: "MiG-31BM Foxhound"
+  STR_INTERCEPTOR_UFOPEDIA: "A high-speed interceptor designed for strategic defense. Powered by dual D-30F6 afterburning turbofans, it features advanced shielded avionics and long-range radar capabilities. It remains the fastest operational combat aircraft, representing the pinnacle of Earth's aerial interception technology."
+
+  STR_SKYRANGER: "Harrier II 'Sky-Carrier'"
+  STR_SKYRANGER_UFOPEDIA: "A heavy-lift troop transporter utilizing VAK-191 V.T.O.L. technology. Powered by quadruple Rolls-Royce Pegasus modified engines, it remains the fastest strategic deployment craft in the world, capable of rapid global response in any terrain."
+
+  STR_STINGRAY: "AIM-9X Sidewinder"
+  STR_STINGRAY_UC: "AIM-9X SIDEWINDER"
+  STR_STINGRAY_UFOPEDIA: "An advanced short-range air-to-air missile utilizing fifth-generation infrared homing technology. Equipped with specially shielded digital electronics and thrust-vectoring control, it provides superior tracking against high-agility targets with extreme resistance to countermeasures."
+
+  STR_AVALANCHE: "R-33 'Nuclear Spike' (AA-9 Amos)"
+  STR_AVALANCHE_UC: "R-33 'Nuclear Spike' (AA-9 Amos)"
+  STR_AVALANCHE_UFOPEDIA: "A strategic long-range air-to-air missile modified with a tactical nuclear warhead. Originally designed for the Foxhound interceptor, this extremely heavy weapon system uses semi-active radar homing to deliver a devastating atomic payload capable of neutralizing large extraterrestrial craft."
+
+  STR_CANNON: "GAU-8/A Rotary Cannon"
+  STR_CANNON_UC: "GAU-8/A Rotary Cannon"
+  STR_CANNON_UFOPEDIA: "A SEVEN-BARREL GATLING-STYLE ROTARY CANNON UTILIZING 30MM PGU-14/B ARMOR-PIERCING INCENDIARY ROUNDS. FEATURING A CORE OF DEPLETED URANIUM, IT IS CAPABLE OF PENETRATING OVER 16 INCHES OF REINFORCED STEEL, MAKING IT THE ONLY CONVENTIONAL BALLISTIC SYSTEM EFFECTIVE AGAINST UFO HULL INTEGRITY."
+
+  STR_STINGRAY_LAUNCHER: "LAU-127 Digital Rail (AIM-9X)"
+  STR_STINGRAY_LAUNCHER_UC: "LAU-127 DIGITAL RAIL"
+  STR_STINGRAY_LAUNCHER_UFOPEDIA: "The LAU-127 is a specialized high-speed digital rail launcher designed for the AIM-9X Sidewinder. It provides a constant data link between the interceptor's fire control computer and the missile's seeker head. This lightweight interface allows for high-off-boresight target acquisition, making it the primary choice for close-range engagements with agile extraterrestrial craft."
+
+  STR_AVALANCHE_LAUNCHER: "AKU-410 Trapeze (R-33)"
+  STR_AVALANCHE_LAUNCHER_UC: "AKU-410 Trapeze (R-33)"
+  STR_AVALANCHE_LAUNCHER_UFOPEDIA: "The AKU-410 is a heavy-duty hydraulic ejection launcher specifically engineered to deploy the R-33 'Nuclear Spike' long-range missile. Due to the missile's extreme mass, this 'Trapeze' system is required to safely clear the projectile from the interceptor's fuselage before its main rocket motor ignites. It is the primary heavy engagement system for neutralizing large-scale threats."
+
+  STR_LASER_CANNON: "LDEW DragonFire (AM-Gen)"
+  STR_LASER_CANNON_UC: "LDEW DRAGONFIRE"
+  STR_LASER_CANNON_UFOPEDIA: "A REVOLUTIONARY LASER DIRECTED ENERGY WEAPON (LDEW) BASED ON BRITISH DRAGONFIRE OPTICS. BY REPLACING TRADITIONAL CAPACITORS WITH A COMPACT ANTI-MATTER REACTION CHAMBER, IT DELIVERS A SUSTAINED MULTI-MEGAWATT BEAM CAPABLE OF MELTING ALIEN HULLS AT LONG RANGES WITH NEAR-ZERO LOGISTICAL COST."
+
+  STR_LASER_CANNON: "LDEW DragonFire (AM-Gen)"
+  STR_LASER_CANNON_UC: "LDEW DRAGONFIRE"
+  STR_LASER_CANNON_UFOPEDIA: "A REVOLUTIONARY LASER DIRECTED ENERGY WEAPON (LDEW) BASED ON BRITISH DRAGONFIRE OPTICS. BY REPLACING TRADITIONAL CAPACITORS WITH A COMPACT ANTI-MATTER REACTION CHAMBER, IT DELIVERS A SUSTAINED MULTI-MEGAWATT BEAM CAPABLE OF MELTING ALIEN HULLS AT LONG RANGES WITH NEAR-ZERO LOGISTICAL COST."
+
+  # --- AIRCRAFT AMMUNITION STOCKS ---
+  STR_STINGRAY_MISSILES: "AIM-9X Sidewinder Missiles"
+  STR_STINGRAY_MISSILES_UC: "AIM-9X SIDEWINDER (x1)"
+  
+  STR_AVALANCHE_MISSILES: "R-33 'Nuclear Spike' Missiles"
+  STR_AVALANCHE_MISSILES_UC: "R-33 'NUCLEAR SPIKE' (x1)"
+
+  STR_CANNON_ROUNDS_X50: "30mm PGU-14/B API (x50)"
+  STR_CANNON_ROUNDS_X50_UC: "30MM PGU-14/B API Silver Bulett"
+  STR_CANNON_ROUNDS_X50_UFOPEDIA: "The PGU-14/B Armor-Piercing Incendiary (API) round is the primary ammunition for the GAU-8/A Avenger rotary cannon. Featuring a high-density depleted uranium (DU) penetrator, it provides unmatched kinetic energy. These 'Silver Bullets' are specifically designed to punch through the reinforced hulls of extraterrestrial craft, shredding internal components with a high-velocity stream of molten metal."
+
+
+  # --- 2. INFANTRY WEAPONS ---
+  STR_SPEC_OPS_SNIPER_RIFLE: "M99-AMR'Hammerhead'AntiMateriel"
+  STR_SNIPER_AP_AMMO: "12.7mm Mk 211 HEIAP clip"
+  STR_SPEC_OPS_SNIPER_RIFLE_UFOPEDIA: "The Hammerhead is a high-precision anti-materiel rifle featuring a unique counter-weight hammer at the muzzle to mitigate recoil and barrel harmonic vibration. This allows for unmatched accuracy at extreme ranges, delivering 12.7mm armor-piercing rounds with surgical precision. It is heavy and slow to aim, but one shot is usually all it takes for soft targets."
+  
+  STR_PISTOL: "Makarov PMM"
+  STR_PISTOL_UC: "MAKAROV PMM"
+  STR_PISTOL_UFOPEDIA: "The PMM is a high-pressure modernization of the classic Soviet sidearm. Utilizing reinforced 9x18mm armor-piercing rounds, it achieves exceptional muzzle velocity. Its 12-round capacity and rugged construction make it a formidable last-resort weapon against extraterrestrial threats."
+
+  STR_RIFLE: "H&K G36 'Kestrel' Assault Rifle"
+  STR_RIFLE_UC: "H&K G36 'KESTREL'"
+  STR_RIFLE_UFOPEDIA: "The H&K G36 has been selected as the standard X-Com assault rifle. This cutting-edge weapon system, adopted by the Bundeswehr in the late 90s, features a lightweight polymer chassis and a built-in 3x optical sight. It offers a 20-round magazine capacity (optimized for armor-piercing 5.56mm NATO rounds), capable of semi-automatic, burst, and fully automatic fire modes, providing exceptional versatility in alien engagements."
+
+  # --- HEAVY INFANTRY WEAPONS ---
+  STR_HEAVY_CANNON: "M3 MAAWS 84mm 'Carl Gustaf'"
+  STR_HEAVY_CANNON_UC: "M3 MAAWS 84mm 'Carl Gustaf'"
+  STR_HEAVY_CANNON_UFOPEDIA: "The M3 Multi-Role Anti-Armor Anti-Personnel Weapon System (MAAWS), famously known as the 'Carl Gustaf,' is a 84mm man-portable recoilless rifle. Its versatility is unmatched, allowing X-Com operatives to switch between AP, HE, and Incendiary rounds. This 'pocket artillery' is essential for breaching UFO hulls and neutralizing heavily armored alien units from a distance."
+
+  STR_AUTO_CANNON: "Neopup PAW-20 'Buster' auto"
+  STR_AUTO_CANNON_UC: "Neopup PAW-20 'Buster' auto"
+  STR_AUTO_CANNON_UFOPEDIA: "The Neopup PAW-20 (Personal Assault Weapon) is a revolutionary 20mm point-target grenade launcher. It combines the destructive potential of a heavy cannon with the high-velocity fire rate of a support weapon. Utilizing a 14-round rotary drum magazine, the 'Buster' is capable of suppressing alien squads and breaching fortified positions with devastating efficiency."
+
+  STR_ROCKET_LAUNCHER: "Type 87 Chu-MAT Launcher"
+  STR_ROCKET_LAUNCHER_UC: "Type 87 Chu-MAT Launcher"
+  STR_ROCKET_LAUNCHER_UFOPEDIA: "The Type 87 Chu-MAT is a sophisticated man-portable laser-guided missile system. Unlike unguided rockets, it utilizes a Semi-Active Laser Homing (SALH) seeker. The X-Com variant has been adapted to fire three distinct 110mm warhead types: Tactical HE (Small), Tandem-Charge HEAT (Large), and Thermobaric Incendiary, ensuring total tactical flexibility."
+
+  STR_9K145_SHTIL: "9K145 'Shtil-M' ATGM"
+  STR_9K145_SHTIL_UFOPEDIA: "The 9K145 'Shtil-M' is a 5th-generation man-portable anti-tank guided missile (ATGM) system. Designed for high-clutter environments, it utilizes a sophisticated 'Top-Attack' flight profile (arcHit), striking the target's vulnerable upper hull where armor is thinnest. Engineered specifically to neutralize ultra-heavy Elerium-alloy threats like the Sectopod and Cyberdisc. Requires a kneeling position for launch and expert handling."
+  STR_9K145_SHTIL_MISSILE: "Shtil-M Tandem-HEAT Missile"
+  STR_9K145_SHTIL_MISSILE_UFOPEDIA: "High-Explosive Anti-Tank (HEAT) missile featuring a tandem-charge warhead. The initial charge disrupts reactive layers, allowing the secondary molten copper jet to penetrate even the dense kinetic shielding found on advanced alien robotic platforms. Exceptional armor-piercing capabilities."
+
+
+
+  # --- PISTOL AMMO (MAKAROV PMM) ---
+  STR_PISTOL_CLIP: "9x18mm PMM AP Magazine"
+  STR_PISTOL_CLIP_UC: "9x18MM PMM AP MAG (x12)"
+
+  # --- RIFLE AMMO (H&K G36) ---
+  STR_RIFLE_CLIP: "5.56mm NATO G36 Magazine"
+  STR_RIFLE_CLIP_UC: "5.56MM NATO G36 MAG (x20)"
+
+  # --- HEAVY CANNON AMMO (M3 MAAWS CARL GUSTAF) ---
+  STR_HC_AP_AMMO: "84mm AP Shell"
+  STR_HC_AP_AMMO_UC: "84mm AP Shell"
+  STR_HC_HE_AMMO: "84mm HE-FRAG Shell"
+  STR_HC_HE_AMMO_UC: "84mm HE-FRAG Shell"
+  STR_HC_I_AMMO: "84mm INC-ADM Shell"
+  STR_HC_I_AMMO_UC: "84mm INC-ADM Shell"
+
+  # --- AUTO CANNON AMMO (NEOPUP PAW-20) ---
+  STR_AC_AP_AMMO: "20mm SAPHEI AP Belt"
+  STR_AC_AP_AMMO_UC: "20mm SAPHEI AP Belt"
+  STR_AC_HE_AMMO: "20mm HE Belt"
+  STR_AC_HE_AMMO_UC: "20mm HE Belt"
+  STR_AC_I_AMMO: "20mm Phosphorus INC Belt"
+  STR_AC_I_AMMO_UC: "20mm Phosphorus INC Belt"
+
+  # --- ROCKET LAUNCHER AMMO (TYPE 87 CHU-MAT) ---
+  STR_SMALL_ROCKET: "110mm ATM 'Kestrel' (Small)"
+  STR_SMALL_ROCKET_UC: "110MM ATM 'KESTREL' (HE)"
+  STR_LARGE_ROCKET: "110mm ATM 'Dragon' (Large)"
+  STR_LARGE_ROCKET_UC: "110MM ATM 'DRAGON' (HEAT)"
+  STR_INCENDIARY_ROCKET: "110mm ATM 'Vulcan' (INC)"
+  STR_INCENDIARY_ROCKET_UC: "110MM ATM 'VULCAN' (INC)"
+
+  # --- THROWABLES & MINES ---
+  STR_GRENADE: "M26A2 'Limon' Grenade"
+  STR_GRENADE_UC: "M26A2 'LIMON' GRENADE"
+  STR_GRENADE_UFOPEDIA: "The M26A2 'Limon' is a highly effective fragmentation hand grenade of Israeli design. Featuring a notched coil liner, it produces a lethal spray of shrapnel. Its reliable time-delay fuse is adjustable, making it the perfect tool for clearing rooms or flushing out Sectoids from cover. A staple of IDF infantry, it has been adopted by X-Com for its ruggedness."
+
+  STR_SMOKE_GRENADE: "M18 'White-Out' Smoke"
+  STR_SMOKE_GRENADE_UC: "M18 'WHITE-OUT' SMOKE"
+  STR_SMOKE_GRENADE_UFOPEDIA: "The M18 is a standard issue tactical smoke grenade designed to create dense concealment. Utilizing a reliable pyrotechnic mixture, it rapidly generates a thick smoke screen vital for masking troop movements, providing cover during extractions, or confusing alien sensor arrays. Essential for tactical flexibility during ground operations."
+
+  STR_PROXIMITY_GRENADE: "VS-SAPFM-3 'Venom' Mine"
+  STR_PROXIMITY_GRENADE_UC: "VS-SAPFM-3 'VENOM' MINE"
+  STR_PROXIMITY_GRENADE_UFOPEDIA: "The VS-SAPFM-3 is an Italian-designed high-tech anti-personnel mine. Constructed primarily from non-magnetic polymers, it is difficult to detect with conventional sensors. Its advanced seismic and infrared proximity sensors activate once stabilized, ready to neutralize any alien movement within its kill radius. Extreme caution is required during deployment."
+
+  # --- SPECIAL EQUIPMENT ---
+  STR_STUN_ROD: "Stun-Lance 'Volta-99'"
+  STR_STUN_ROD_UC: "STUN-LANCE 'VOLTA-99'"
+  STR_STUN_ROD_UFOPEDIA: "The 'Volta-99' is an experimental close-quarters neutralization tool developed for the live capture of extraterrestrial subjects. Utilizing high-capacity liquid dielectric capacitors, it delivers a massive 5-million-volt non-lethal electrical discharge. This surge overrides the subject's central nervous system, causing immediate muscular collapse without permanent tissue damage."
+
+  STR_MOTION_SCANNER: "Elbit Xaver-400 Motion Radar"
+  STR_MOTION_SCANNER_UC: "ELBIT XAVER-400 RADAR"
+  STR_MOTION_SCANNER_UFOPEDIA: "The Xaver-400 is a cutting-edge portable radar system developed by Elbit Systems. Utilizing advanced Ultra-Wideband (UWB) technology, it provides 'through-wall' sensing, detecting static and moving life forms behind solid barriers. Essential for urban combat, this device allows commanders to pinpoint enemy positions and vital signs without entering the line of fire."
+
+  STR_ELECTRO_FLARE: "MS-2000(M) Tactical Strobe"
+  STR_ELECTRO_FLARE_UC: "MS-2000(M) STROBE"
+  STR_ELECTRO_FLARE_UFOPEDIA: "The MS-2000(M) is a rugged, high-intensity electronic strobe light used for marking positions and illuminating dark environments. Unlike chemical flares, this device provides a continuous high-frequency flash visible across multiple spectrums, including Infrared (IR). Its waterproof and shock-resistant casing allows it to be thrown into unknown territory, revealing hidden threats during night operations without giving away the operative's exact position."
+
+  STR_MEDI_KIT: "IdF 'Trauma-Pax' Combat MD"
+  STR_MEDI_KIT_UC: "IDF 'TRAUMA-PAX' KIT"
+  STR_MEDI_KIT_UFOPEDIA: "The 'Trauma-Pax' is a comprehensive field medical system based on the revolutionary Israeli Emergency Bandage design. This kit provides three critical life-saving functions: HEAL (applies advanced hemostatic agents to stop fatal bleeding and restore health), STIM (delivers high-dose adrenaline via auto-injectors to restore energy), and DE-STUN (utilizes specialized smelling salts and stimulants to reduce stunning effects). A vital tool for maintaining squad integrity under extreme extraterrestrial pressure."
+
+############LDEW - Laser WEAPONS
+  STR_LASER_PISTOL: "LDEW IAI 'Spark' pistol"
+  STR_LASER_PISTOL_UC: "LDEW IAI 'Spark' pistol"
+  STR_LASER_PISTOL_UFOPEDIA: "The 'Spark' engineered by Israel Aerospace Industries, is the definitive light directed-energy sidearm. This model features a miniaturized solid-state laser resonator, providing significantly thermal dissipation over earlier prototypes. Its surgical precision and zero-recoil discharge make it an ideal defensive weapon for specialists and officers."  
+  
+  STR_LASER_RIFLE: "LDEW Type-99 'Houyi'"
+  STR_LASER_RIFLE_UC: "LDEW Type-99 'Houyi'"
+  STR_LASER_RIFLE_UFOPEDIA: "The Houyi represents the pinnacle of Chinese energy infantry weapons. This LDEW strike rifle offers a perfect balance between discharge rate and thermal stability."
+
+  STR_HEAVY_LASER: "LDEW Objekt 192-M 'Molot'"
+  STR_HEAVY_LASER_UC: "LDEW Objekt 192-M 'Molot'"
+  STR_HEAVY_LASER_UFOPEDIA: "A relic of Soviet high-energy physics, modernized for X-Com. The Molot (Hammer) uses synthetic ruby arrays to deliver a devastating continuous wave. It is heavy, but unstoppable."
+
+  STR_LASER_CANNON: "LDEW 1K17-AM Szhatie Beam Array"
+  STR_LASER_CANNON_UC: "LDEW 1K17-AM Szhatie Beam Array"
+  STR_LASER_CANNON_UFOPEDIA: "The 1K17-AM 'Szhatie' is a multi-channel laser directed-energy weapon (LDEW) adapted for aerial combat. By synchronizing multiple high-power emitters, it delivers a concentrated stream of photons that can burn through UFO hulls at significant distances. Its greatest advantage is the lack of physical ammunition, relying solely on the craft's energy reserves."
+
+ # --- 1. PERSONAL ARMOR (GERMAN TECH) ---
+  STR_PERSONAL_ARMOR: "IdZ 'Gladius' Nano-Composite"
+  STR_PERSONAL_ARMOR_UC: "IdZ 'Gladius' Suit"
+
+  STR_POWER_ARMOR: "IdZ-P 'Magen' Powered Frame"
+  STR_POWER_ARMOR_UC: "IdZ-P 'Magen' Powered Frame"
+ 
+  STR_FLYING_ARMOR: "IdZ-F 'Valkyrie' Strike-Suit"
+  STR_FLYING_ARMOR_UC: "IdZ-F 'Valkyrie' Strike-Suit"
+ 
+  # --- NV UPGRADED ARMOR (LORE CONNECTED) ---
+  STR_PERSONAL_ARMOR_NV: "IdZ 'Gladius' NV Specter"
+  STR_PERSONAL_ARMOR_NV_UC: "IdZ 'Gladius' NV-Specter"
+  STR_PERSONAL_ARMOR_NV_UFOPEDIA: "The 'NV-Specter' variant of the Gladius suit integrates a high-definition thermal imaging visor directly into the helmet. By synchronizing the German nano-composite protection with X-COM's new light-intensification tech, operatives can now maintain full combat awareness in pitch-black environments without the need for external flares."
+
+  STR_POWER_SUIT_NV: "IdZ-P 'Magen' NV Goliath"
+  STR_POWER_SUIT_NV_UC: "IdZ-P 'Magen' NV-Goliath"
+  STR_POWER_SUIT_NV_UFOPEDIA: "Magen powered frame, the 'Night-Shield' configuration adds an active infrared sensor suite to the exoskeleton's HUD. This allows the heavy weapons specialist to identify and engage targets through smoke, fog, and total darkness, turning the powered armor into a true 24/7 siege platform."
+
+  STR_FLYING_SUIT_NV: "IdZ-F 'Valkyrie' NV Owl-Eye"
+  STR_FLYING_SUIT_NV_UC: "IdZ-F 'Valkyrie' NV Owl-Eye"
+  STR_FLYING_SUIT_NV_UFOPEDIA: "The 'Owl-Eye' is the ultimate evolution of the Valkyrie strike-suit. By linking the anti-gravity propulsion sensors with advanced nocturnal optics, this suit grants the operative 'predator-level' vision from high altitudes. It effectively eliminates the alien advantage of night-side terror missions."
+
+  # --- STANDARD UGV PLATFORMS (NO-NV) ---
+  STR_TANK_CANNON: "M1A2 Abrams 'Iron Sentinel' CAN"
+  STR_TANK_CANNON_UC: "M1A2 Abrams 'Iron Sentinel' CAN"
+  STR_TANK_CANNON_UFOPEDIA: "The 'Iron Sentinel' is a specialized, unmanned conversion of the M1A2 Abrams chassis. This UGV replaces the traditional crew cabin with advanced remote-link avionics and an automated feeding system. Armed with a reliable 105mm M68A1 rifled cannon, it provides unmatched mobile fire support and heavy composite armor protection, capable of withstanding multiple hits from alien thermal weaponry."
+
+  STR_TANK_ROCKET_LAUNCHER: "TOS-1A 'Buratino' MRLS"
+  STR_TANK_ROCKET_LAUNCHER_UC: "TOS-1A 'BURATINO' MRLS"
+  STR_TANK_ROCKET_LAUNCHER_UFOPEDIA: "The 'Buratino' is a devastating unmanned rocket artillery platform based on a modified T-80 chassis. Unlike precision laser-guided systems, this UGV is designed for area saturation using unguided 122mm thermobaric and high-explosive rockets. A single volley can incinerate entire city blocks, flushing out biological threats. Its thick armor allows it to operate in the most hostile environments."
+
+  STR_TANK_LASER_CANNON: "LDEW Objekt 1K17 - Szhatie"
+  STR_TANK_LASER_CANNON_UC: "LDEW Objekt 1K17 - Szhatie"
+  STR_TANK_LASER_CANNON_UFOPEDIA: "The 1K17 'Szhatie' is a heavy mobile laser platform. Developed from top-secret Soviet blueprints, it uses a multi-channel ruby laser system to deliver concentrated energy beams. This automated platform features a unique multi-channel optical system utilizing 12 massive synthetic ruby crystals to focus a devastating high-energy beam."
+
+  # --- TANK AMMO (ABRAMS & BURATINO) ---
+  STR_HWP_CANNON_SHELLS: "105mm M68A1 Cannon Shells"
+  STR_HWP_CANNON_SHELLS_UC: "105mm M68A1 Shells"
+  STR_HWP_ROCKETS: "122mm TOS-1A TBX Rocket"
+  STR_HWP_ROCKETS_UC: "122mm TOS-1A TBX Rocket"
+
+  STR_HOVERTANK_PLASMA: "X-E4 IAI 'Ra’am Doresh'"
+  STR_HOVERTANK_PLASMA_UC: "X-E4 IAI 'Ra’am Doresh'"
+  STR_HOVERTANK_PLASMA_UFOPEDIA: "Designated by IAI as the 'Ra’am Doresh' (Thunderbolt), this tactical UCAV is a direct result of reverse-engineering alien anti-gravity propulsion. Originally a terror weapon used by Sectoid squads, X-COM engineers have repurposed the chassis into a high-altitude fire support platform. Armed with a stabilized plasma-emitter, it excels in thermal disintegration of hardened targets. Its integrated 'Shadow-Bolt' avionics suite, featuring advanced NVD and multispectral sensors, grants X-COM forces a dominant tactical advantage during nocturnal search-and-destroy operations."
+
+  STR_HOVERTANK_LAUNCHER: "IAI 'Barak-H' UCAV"
+  STR_HOVERTANK_LAUNCHER_UC: "IAI 'BARAK-H' UCAV"
+  STR_HOVERTANK_LAUNCHER_UFOPEDIA: "The 'Barak-H' (Heavy-Strike) is the pinnacle of IAI’s autonomous flight research, integrating reverse-engineered alien propulsion with a multi-role fusion missile bay. This unit is significantly up-armored to withstand direct hits. Its tactical launcher fires miniaturized Fusion-Ball warheads, capable of programmed flight paths. This platform provides X-Com with supreme mobile artillery, capable of surgically neutralizing targets from behind cover."
+
+  # --- NV UPGRADED TANKS (M1A2 & RQ-180) ---
+  STR_TANK_CANNON_NV: "M1A2 Merkava Abrams CAN"
+  STR_TANK_CANNON_NV_UC: "M1A2 Merkava Abrams CAN"
+  STR_TANK_CANNON_NV_UFOPEDIA: "The M1A2 Merkava Abrams is a hybrid platform combining US armor reliability with Israeli urban warfare adaptations. This 'Night Hunter' edition features an integrated thermal imaging suite, allowing the crew to engage targets in total darkness with the standard 105mm kinetic penetrator."
+
+  STR_TANK_LASER_CANNON_NV: "LDEW M1A2 Merkava Iron Beam"
+  STR_TANK_LASER_CANNON_NV_UC: "LDEW M1A2 Merkava Iron Beam"
+  STR_TANK_LASER_CANNON_NV_UFOPEDIA: "Equipped with the high-intensity 'Iron Beam' solid-state laser, this variant eliminates the need for ballistic ammunition. By utilizing a stabilized ruby-crystal core, it delivers high-frequency thermal pulses capable of melting alien alloys at long ranges, even through nocturnal fog."
+
+  STR_TANK_ROCKET_LAUNCHER_NV: "M1A2 Merkava Pereh MRLS"
+  STR_TANK_ROCKET_LAUNCHER_NV_UC: "M1A2 Merkava Pereh MRLS"
+  STR_TANK_ROCKET_LAUNCHER_NV_UFOPEDIA: "The Pereh is a tactical deception unit. Behind its reinforced turret lies a concealed multi-cell rocket array. Designed for 90s-style infrared thermal seeking, its missiles lock onto the heat signatures of alien power sources, making it the ultimate fire-and-forget solution for night skirmishes."
+
+  STR_HOVERTANK_PLASMA_NV: "RQ-180 X-E4 Shadow-Bolt"
+  STR_HOVERTANK_PLASMA_NV_UC: "RQ-180 SHADOW-BOLT"
+  STR_HOVERTANK_PLASMA_NV_UFOPEDIA: "The RQ-180 Shadow-Bolt represents the pinnacle of aerial stealth. This unmanned platform uses gravity-cancelling propulsion to loiter silently above the battlefield. Its down-scaled alien plasma cannon is synchronized with low-light sensors, providing lethal air-to-ground support."
+
+  STR_HOVERTANK_LAUNCHER_NV: "RQ-180 X-B10 Spike"
+  STR_HOVERTANK_LAUNCHER_NV_UC: "RQ-180 X-B10 Spike"
+  STR_HOVERTANK_LAUNCHER_NV_UFOPEDIA: "Utilizing the advanced Spike NLOS (Non-Line-Of-Sight) missile system, this drone can engage targets from behind cover or at extreme altitudes. By transmitting real-time sensor data back to X-COM command, the Shadow-Bolt acts as a remote surgical strike platform in any atmospheric condition."
+
+  # --- TECHNOLOGY ---
+  STR_NIGHT_VISION: "Advanced Night Vision Tech"
+  STR_NIGHT_VISION_UFOPEDIA: "Standard X-COM Night Vision technology utilizes light intensification and thermal overlay. By integrating these sensors directly into the tactical visor, soldiers and vehicle crews gain a 20/15 visual range in complete darkness, effectively neutralizing the aliens' traditional advantage."
+
+  STR_LASER_WEAPONS: "Laser Directed Energy Weapons"
+
+  # --- SNIPER SPECIALS ---
+  STR_SPEC_OPS_LASER_SNIPER: "Spec Ops Laser Sniper Rifle"
+  STR_SPEC_OPS_LASER_SNIPER_UC: "SPEC OPS LASER SNIPER RIFLE"
+  STR_SPEC_OPS_LASER_SNIPER_UFOPEDIA: "A precision-engineered long-range weapon. By combining heavy laser emitters with Night Vision-assisted optics, this rifle offers unmatched accuracy. NOTE: Requires specialized battery packs and has a significant weight penalty."
+
+  STR_SPEC_OPS_PLASMA_SNIPER: "Spec Ops Plasma Sniper Rifle"
+  STR_SPEC_OPS_PLASMA_SNIPER_UC: "SPEC OPS PLASMA SNIPER RIFLE"
+  STR_SPEC_OPS_PLASMA_SNIPER_UFOPEDIA: "The ultimate long-range solution. Utilizing gravity-stabilized plasma bolts, it can penetrate almost any known organic material. The complex firing mechanism consumes massive amounts of energy per shot."
+
+  STR_SPEC_OPS_LASER_CLIP: "Laser Sniper Battery"
+  STR_SPEC_OPS_LASER_CLIP_UC: "Laser Sniper Battery"
+  STR_SPEC_OPS_LASER_CLIP_UFOPEDIA: "High-density energy battery modified from alien plasma technology. Provides enough power for 8 high-intensity laser discharges. Ineffective against heavy armored units."
+
+  STR_SPEC_OPS_LASER_CLIP_A: "Laser Sniper Battery (X-E1)"
+  STR_SPEC_OPS_LASER_CLIP_B: "Laser Sniper Battery (X-E2)"
+  STR_SPEC_OPS_PLASMA_CLIP_A: "Spec-Ops Plasma Magazine (X-E2)"
+  STR_SPEC_OPS_PLASMA_CLIP_B: "Spec-Ops Plasma Magazine (X-E3)"
+
+  STR_SPEC_OPS_PLASMA_CLIP: "Spec-Ops Plasma Magazine"
+  STR_SPEC_OPS_PLASMA_CLIP_UC: "Spec-Ops Plasma Magazine"
+  STR_SPEC_OPS_PLASMA_CLIP_UFOPEDIA: "Overclocked plasma magazine. By siphoning energy from multiple standard clips, it delivers a devastating 175-power payload. Capacity is limited to 8 rounds."
+
+   # --- OTHER ITEMS ---
+  STR_STUN_BOMB: "90mm 'Snooze' Gas Grenade"
+  STR_STUN_BOMB_UC: "90MM 'SNOOZE' GAS GRENADE"
+ 
+  STR_SMALL_LAUNCHER: "MGL-140 'Sandman' Launcher"
+  STR_SMALL_LAUNCHER_UC: "MGL-140 'SANDMAN' LAUNCHER"
+ 
+  STR_MIND_PROBE: "Neuro-Link 'Oracle' Scanner"
+  STR_MIND_PROBE_UC: "NEURO-LINK 'ORACLE'"
+ 
+  STR_PSI_AMP: "Neural-Feedback 'Ghost' Amp"
+  STR_PSI_AMP_UC: "NEURAL-FEEDBACK 'GHOST' AMP"
+ 
+  # --- ALIEN INFANTRY WEAPONRY (CATALOGED BY X-COM) ---
+  STR_PLASMA_PISTOL: "X-E1 'Spark' Compact Plasma"
+  STR_PLASMA_PISTOL_UC: "X-E1 'SPARK' COMPACT PLASMA"
+  STR_PLASMA_PISTOL_UFOPEDIA: "The X-E1 'Spark' is the most common alien sidearm encountered by our forces. This compact energy projector utilizes a miniaturized magnetic containment field to accelerate superheated ionized gas. While it lacks the devastating punch of its larger counterparts, its high rate of fire and extreme accuracy make it a lethal threat in close-quarters engagements. X-COM technicians have successfully adapted our power cells to initialize its firing sequence."
+
+  STR_PLASMA_RIFLE: "X-E2 'Pulse' Plasma Rifle"
+  STR_PLASMA_RIFLE_UC: "X-E2 'PULSE' PLASMA RIFLE"
+  STR_PLASMA_RIFLE_UFOPEDIA: "Designated as the 'Pulse,' the X-E2 is the backbone of the alien infantry. This sophisticated assault weapon fires a stream of high-velocity plasma bolts stabilized by a localized gravity well. Its armor penetration capabilities far exceed any conventional ballistic system. The integrated cooling fins and advanced optics suggest a weapon designed for prolonged tactical operations in various atmospheric conditions. It remains the primary focus of our reverse-engineering efforts."
+
+  STR_HEAVY_PLASMA: "X-E3 'Nova' Heavy Projector"
+  STR_HEAVY_PLASMA_UC: "X-E3 'NOVA' HEAVY PROJECTOR"
+  STR_HEAVY_PLASMA_UFOPEDIA: "The X-E3 'Nova' is a devastating heavy support weapon. By concentrating massive amounts of energy into a single, high-density plasma discharge, it can incinerate tank armor and reinforced concrete with ease. Its weight and recoil-like energy backflow require specialized training or powered exoskeletons to operate effectively. Encountering an alien unit armed with a 'Nova' represents a Tier-1 tactical threat to any X-COM squad."
+
+  STR_PLASMA_CANNON: "X-E4 'Solaris' Plasma Beam"
+  STR_PLASMA_CANNON_UC: "X-E4 'SOLARIS' PLASMA BEAM"
+  STR_PLASMA_CANNON_UFOPEDIA: "The X-E4 'Solaris' represents the pinnacle of miniaturized capital ship technology adapted for our Interceptor fleet. By synchronizing multiple magnetic acceleration coils from the 'Nova' series into a single elongated firing assembly, the 'Solaris' achieves a focused, high-frequency plasma stream capable of melting UFO hulls at extreme ranges. Its power requirements are so immense that it necessitates a direct link to a dedicated UFO Power Source. Once installed, it effectively renders all conventional autocannons and missile systems obsolete in the theater of aerial warfare."
+
+  STR_BLASTER_LAUNCHER: "X-B0 'Archangel' Guided Launcher"
+  STR_BLASTER_LAUNCHER_UC: "X-B0 'ARCHANGEL' LAUNCHER"
+  STR_BLASTER_LAUNCHER_UFOPEDIA: "The 'Archangel' is the most advanced tactical weapon system yet discovered. It launches a high-explosive plasma warhead that can be steered in mid-flight via a direct psionic or radio-telemetry link. This allows the projectile to navigate complex indoor environments or bypass cover entirely, striking targets from unexpected angles. Its deployment by alien forces has necessitated a complete overhaul of our defensive positioning protocols."
+
+  STR_FUSION_MISSILE: "X-A1 'Singularity' Launcher"
+  STR_FUSION_MISSILE_UC: "X-A1 'SINGULARITY' AM-LAUNCHER"
+  STR_FUSION_MISSILE_UFOPEDIA: "The X-A1 'Singularity' is the ultimate answer to alien capital ships. Unlike the 'Solaris' stream, the 'Singularity' launches a self-contained anti-matter warhead. Upon impact, the containment field collapses, triggering a total matter-antimatter annihilation. This weapon represents our most significant leap in physics, effectively allowing our interceptors to engage Battleship-class threats with a high probability of total target destruction. Due to its extreme complexity, production is slow and resource-intensive."
+
+
+  # --- ALIEN AMMUNITION (X-COM DESIGNATION) ---
+  STR_PLASMA_PISTOL_CLIP: "X-E1 Plasma Battery"
+  STR_PLASMA_PISTOL_CLIP_UC: "X-E1 PLASMA BATTERY"
+  STR_PLASMA_RIFLE_CLIP: "X-E2 Plasma Core"
+  STR_PLASMA_RIFLE_CLIP_UC: "X-E2 PLASMA CORE"
+  STR_HEAVY_PLASMA_CLIP: "X-E3 Plasma Cell"
+  STR_HEAVY_PLASMA_CLIP_UC: "X-E3 PLASMA CELL"
+  STR_BLASTER_BOMB: "X-B0 Guided Warhead"
+  STR_BLASTER_BOMB_UC: "X-B0 GUIDED WARHEAD"
+  
+    # --- ALIEN EXPLOSIVES ---
+  STR_ALIEN_GRENADE: "X-G9 'Singularity' Grenade"
+  STR_ALIEN_GRENADE_UC: "X-G9 'SINGULARITY' GRENADE"
+  STR_ALIEN_GRENADE_UFOPEDIA: "The X-G9 is a terrifying feat of alien engineering. This compact spherical device functions as a localized singularity generator, collapsing a high-density plasma field upon detonation. The resulting explosion delivers a 360-degree thermal and kinetic shockwave that far exceeds the yield of any conventional human explosive. Its casing is constructed from unknown alloys, featuring a touch-sensitive ignition interface that our engineers have only recently managed to stabilize for X-COM use."

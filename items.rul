@@ -1,0 +1,321 @@
+items:
+  - type: STR_SPEC_OPS_SNIPER_RIFLE
+    damageRange: 20
+    experienceTrainingMode: 1
+    skillApplied: true         # V nových verzích OXCE: Použije se vojákův skill pro výpočet šance na zásah
+    twoHanded: true
+    oneHandedPenalty: 100  # Pokud má v druhé ruce cokoliv, přesnost klesne o 100 % (vůbec netrefí)
+    blockEquip: true       # V některých UI verzích vizuálně omezí druhou ruku
+    size: 0.6
+    costBuy: 85000
+    costSell: 68000
+    weight: 25
+    bigSprite: 1           # Vanilla Rifle Bigob
+    floorSprite: 1         # Vanilla Rifle Floor
+    handSprite: 0          # Vanilla Rifle Hand
+    bulletSprite: 4        # Větší kulka (vypadá jako těžký kalibr)
+    fireSound: 11
+    compatibleAmmo:
+      - STR_SNIPER_AP_AMMO
+    accuracyAimed: 140
+    tuAimed: 75
+    maxRange: 40
+    aimRange: 30
+    battleType: 1
+    invWidth: 1
+    invHeight: 3
+    listOrder: 40
+
+  - type: STR_SNIPER_AP_AMMO
+    size: 0.1
+    costBuy: 5000
+    costSell: 4125
+    weight: 2
+    bigSprite: 2           # Vanilla Rifle Ammo Bigob
+    floorSprite: 2
+    hitSound: 22
+    hitAnimation: 26       # Malý záblesk (simuluje HEIAP dopad)
+    power: 110              # Pořádná prachová nálož
+    damageType: 1          # AP (Armor Piercing)
+    clipSize: 5
+    battleType: 2
+    armorToDamage: 0.8
+    listOrder: 41
+    
+##########################################xcost buy!!!!
+  - type: STR_9K145_SHTIL
+    costBuy: 85000
+    costSell: 68000
+    size: 0.4
+    weight: 18
+    bigSprite: 14            # Large Launcher
+    floorSprite: 13
+    handSprite: 48
+    bulletSprite: 9
+    fireSound: 52
+    compatibleAmmo:
+      - STR_9K145_SHTIL_MISSILE
+    accuracySnap: 80
+    accuracyAimed: 115
+    tuSnap: 45
+    tuAimed: 70
+    #kneelToShoot: true       # Povinné zakleknutí
+    twoHanded: true
+    #oneHandedPenalty: 100
+    arcHit: true             # KLÍČOVÉ: Střela dopadá SHORA
+    maxRange: 50
+    battleType: 1
+    invWidth: 2
+    invHeight: 3
+    listOrder: 42
+
+  - type: STR_9K145_SHTIL_MISSILE
+    costBuy: 2500
+    costSell: 1850
+    size: 0.2
+    weight: 7
+    power: 165               # Brutální síla
+    damageType: 1            # AP (Armor Piercing)
+    armorToDamage: 0.4       # Ignoruje 60% armoru (Sectopod 145 -> 58!)
+    damageRange: 10          # Rozptyl 90-110% (Chirurgická jistota)
+    clipSize: 1
+    battleType: 2
+    listOrder: 43
+    ##########################kontrola rocket!!! master
+
+
+  - type: STR_PERSONAL_ARMOR_NV
+    size: 1
+    costSell: 86000
+
+  - type: STR_POWER_SUIT_NV
+    size: 1
+    costSell: 133000
+
+  - type: STR_FLYING_SUIT_NV
+    size: 1
+    costSell: 177000
+    
+  # --- TANKY (S kompletními daty zbraní) ---
+  - type: STR_TANK_CANNON_NV
+    size: 6
+    costSell: 800000
+    transferTime: 96
+    weight: 1
+    bigSprite: 43
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 4
+    fireSound: 12
+    compatibleAmmo: [STR_HWP_CANNON_SHELLS]
+    accuracySnap: 70
+    accuracyAimed: 100
+    tuSnap: 33
+    tuAimed: 80
+    battleType: 1
+    fixedWeapon: true
+    invWidth: 2
+    invHeight: 3
+    turretType: 0
+
+  - type: STR_TANK_ROCKET_LAUNCHER_NV
+    arcingShot: true
+    size: 6
+    costSell: 850000
+    transferTime: 96
+    weight: 1
+    bigSprite: 42
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 0
+    fireSound: 52
+    compatibleAmmo: [STR_HWP_ROCKETS]
+    accuracySnap: 75
+    accuracyAimed: 125
+    tuSnap: 45
+    tuAimed: 75
+    battleType: 1
+    fixedWeapon: true
+    invWidth: 2
+    invHeight: 3
+    turretType: 1
+
+  - type: STR_TANK_LASER_CANNON
+    size: 6
+    costSell: 594000
+    transferTime: 96
+    weight: 1
+    bigSprite: 54
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 5
+    fireSound: 11
+    hitSound: 19
+    hitAnimation: 36
+    power: 110
+    damageType: 4
+    accuracySnap: 66
+    accuracyAimed: 100
+    tuSnap: 33
+    tuAimed: 75
+    battleType: 1
+    fixedWeapon: true
+    clipSize: -1
+    invWidth: 2
+    invHeight: 3
+    turretType: 2
+
+  - type: STR_TANK_LASER_CANNON_NV
+    size: 6
+    costSell: 1188000
+    transferTime: 96
+    weight: 1
+    bigSprite: 54
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 5
+    fireSound: 11
+    hitSound: 19
+    hitAnimation: 36
+    power: 110
+    damageType: 4
+    accuracyAuto: 50
+    accuracySnap: 85
+    accuracyAimed: 130
+    tuAuto: 45
+    tuSnap: 30
+    tuAimed: 66
+    battleType: 1
+    fixedWeapon: true
+    clipSize: -1
+    invWidth: 2
+    invHeight: 3
+    turretType: 2
+
+  - type: STR_HOVERTANK_PLASMA_NV
+    size: 6
+    costSell: 1760000
+    transferTime: 96
+    weight: 1
+    bigSprite: 40
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 8
+    fireSound: 18
+    hitSound: 19
+    power: 125
+    damageType: 5
+    hitAnimation: 46
+    accuracySnap: 85
+    accuracyAimed: 100
+    tuSnap: 30
+    tuAimed: 60
+    battleType: 1
+    fixedWeapon: true
+    clipSize: -1
+    invWidth: 2
+    invHeight: 3
+    turretType: 3
+
+  - type: STR_HOVERTANK_LAUNCHER_NV
+    size: 6
+    costSell: 2363000
+    transferTime: 96
+    weight: 1
+    bigSprite: 40
+    floorSprite: 0
+    handSprite: 0
+    bulletSprite: 10
+    fireSound: 53
+    compatibleAmmo:
+      - STR_HWP_FUSION_BOMB
+    accuracyAimed: 100
+    tuAimed: 66
+    battleType: 1
+    fixedWeapon: true
+    waypoints: 20
+    invWidth: 2
+    invHeight: 3
+    turretType: 4
+    
+  - type: STR_SPEC_OPS_LASER_SNIPER
+    damageRange: 20
+    experienceTrainingMode: 1
+    skillApplied: true         # V nových verzích OXCE: Použije se vojákův skill pro výpočet šance na zásah
+    twoHanded: true
+    oneHandedPenalty: 100  # Pokud má v druhé ruce cokoliv, přesnost klesne o 100 % (vůbec netrefí)
+    blockEquip: true       # V některých UI verzích vizuálně omezí druhou ruku
+    #handCombined: true #obouruč
+    #blockInventory: true    # Zamkne druhou ruku v inventáři
+    size: 0.6
+    costSell: 500000
+    weight: 35
+    bigSprite: 6           # Dočasně Heavy Laser
+    floorSprite: 6
+    handSprite: 16
+    bulletSprite: 7
+    fireSound: 11
+    compatibleAmmo:
+      - STR_SPEC_OPS_LASER_CLIP
+    accuracyAimed: 165     # Extrémní přesnost
+    tuAimed: 75            # 75% TU - jen jeden výstřel za kolo
+    maxRange: 60
+    aimRange: 40             # Sniper "vidí" cíl jasně na 40 polí i v noci
+    minRange: 5
+    battleType: 1
+    invWidth: 2
+    invHeight: 3
+    
+  - type: STR_SPEC_OPS_LASER_CLIP
+    size: 0.2
+    costSell: 17300
+    weight: 6
+    bigSprite: 41
+    floorSprite: 33
+    hitSound: 19
+    hitAnimation: 36
+    power: 105
+    damageType: 4
+    damageRange: 10
+    armorToDamage: 1.65
+    clipSize: 8
+    battleType: 2
+    armorToDamage: 1.85
+    
+  - type: STR_SPEC_OPS_PLASMA_SNIPER
+    damageRange: 20
+    experienceTrainingMode: 1
+    skillApplied: true         # V nových verzích OXCE: Použije se vojákův skill pro výpočet šance na zásah
+    twoHanded: true
+    oneHandedPenalty: 100  # Pokud má v druhé ruce cokoliv, přesnost klesne o 100 % (vůbec netrefí)
+    blockEquip: true       # V některých UI verzích vizuálně omezí druhou ruku
+    size: 0.6
+    costSell: 750000
+    weight: 40
+    bigSprite: 30          # Dočasně Heavy Plasma
+    floorSprite: 29
+    handSprite: 40
+    bulletSprite: 8
+    fireSound: 18
+    compatibleAmmo:
+      - STR_SPEC_OPS_PLASMA_CLIP
+    accuracyAimed: 165     # Chirurgická přesnost
+    tuAimed: 75            # Skoro celé kolo na jeden výstřel
+    maxRange: 60
+    aimRange: 40
+    minRange: 5
+    battleType: 1
+    invWidth: 2
+    invHeight: 3
+
+  - type: STR_SPEC_OPS_PLASMA_CLIP
+    invWidth: 1
+    invHeight: 2
+    size: 0.2
+    weight: 5
+    power: 150
+    damageType: 5
+    damageRange: 5
+    clipSize: 8
+    battleType: 2
+    armorToDamage: 1.3
